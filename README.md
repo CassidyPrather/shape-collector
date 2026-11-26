@@ -1,5 +1,13 @@
 # Wirenook Shape Collector
 
+> **This package has moved.** The shape collector is no longer a package of
+> its own. The course an avatar lays out from its menu is part of
+> [`net.wirenook.party-tricks`](https://github.com/CassidyPrather/party-tricks)
+> (0.2.0 and later), and the course a world builds into its scene is
+> `ShapeCourse` in [`net.wirenook.contacts`](https://github.com/CassidyPrather/contacts).
+> This repository stays for its history and its 0.1.0 release; nothing new
+> will land here.
+
 Lay out a collect-the-shapes course in any VRChat world, from your avatar,
 for whoever is in the instance. Inspired by crappy VRChat games everywhere.
 
